@@ -1,0 +1,25 @@
+{
+  "name": "languangeguesser",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Toniownn/LanguangeGuesser.git"
+  },
+  "author": "Carl Anthony",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Toniownn/LanguangeGuesser/issues"
+  },
+  "homepage": "https://github.com/Toniownn/LanguangeGuesser#readme",
+  "description": "",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "franc": "^6.2.0",
+    "langs": "^2.0.0"
+  }
+}
